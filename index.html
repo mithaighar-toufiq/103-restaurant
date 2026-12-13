@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#103 Restaurant</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="50" height="50" viewBox="0 0 50 50"><path d="M8 34a17 14 0 0 1 34 0z" fill="#f2c078"/><rect x="5" y="36" width="40" height="4" rx="2" fill="#fdf6ec"/><circle cx="25" cy="16" r="3.5" fill="#fdf6ec"/><path d="M18 10c2-3-2-4 0-7M30 10c2-3-2-4 0-7" stroke="#f2c078" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+<div><div class="tag">#103 &middot; Intermediate</div><h1>Spice Route Restaurant</h1></div></header>
+<main>
+<div>
+<section class="card"><h2>Menu</h2>
+<div class="row"><input id="search" placeholder="Search dishes..."><select id="diet"><option value="">Veg + Non-veg</option><option value="veg">Veg only</option><option value="nonveg">Non-veg only</option></select></div>
+<div id="cats" style="margin:12px 0"></div><div id="menu"></div></section>
+<section class="card"><h2>Book a table</h2>
+<label>Your name</label><input id="bkName" placeholder="Full name">
+<div class="row"><div><label>Phone (10 digits)</label><input id="bkPhone" placeholder="9876543210"></div>
+<div><label>Guests</label><input id="bkGuests" type="number" min="1" max="20" value="2"></div></div>
+<div class="row"><div><label>Date</label><input id="bkDate" type="date"></div>
+<div><label>Time</label><select id="bkTime"><option value="">Select time</option><option>12:00</option><option>13:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select></div></div>
+<p class="err" id="bkErr"></p><button id="bkBtn">Reserve table</button><div id="bookings"></div></section>
+</div>
+<div>
+<section class="card"><h2>Your cart</h2><div id="cart"><p class="empty">Cart is empty — add dishes from the menu.</p></div>
+<div class="total" id="total"></div>
+<label>Order type</label><select id="orderType"><option value="Dine-in">Dine-in</option><option value="Takeaway">Takeaway</option><option value="Delivery">Delivery</option></select>
+<label>Your name for the order</label><input id="ordName" placeholder="Name">
+<p class="err" id="ordErr"></p><button id="orderBtn">Place order</button></section>
+<section class="card"><h2>Order history</h2><div id="orders"><p class="empty">No orders yet.</p></div>
+<button id="clearBtn" class="ghost">Clear saved data</button></section>
+</div>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
